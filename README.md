@@ -21,16 +21,16 @@ The Palmer Penguins dataset has measurements of 344 penguins from three species 
 
 ## Data cleaning
 1. Removed 2 rows that had no measurements at all.
-2. Labelled 10 missing sex values as Unknown instead of guessing them.
+2. Labelled 9 missing sex values as Unknown instead of guessing them.
 3. Fixed one hidden bad entry (a full stop) in the sex column.
 4. Checked for duplicates and found none.
 5. Created new columns: body mass in kg, bill ratio and size class.
 
 ## Key findings
-1. [Gentoo penguins were the heaviest species, with an average body mass of about X g.]
-2. [Males were heavier than females on average.]
-3. [Flipper length and body mass have a strong positive correlation of about 0.87.]
-4. [Species and island overlap, so island effects are hard to separate from species effects.]
+1. Gentoo penguins were the heaviest species, with an average body mass of about 5076.0 g.
+2. Males were heavier than females on average 4545.7 g.
+3. Flipper length and body mass have a strong positive correlation of about 0.87.
+4. Species and island overlap, so island effects are hard to separate from species effects.
 
 ## How to run
 1. Open the notebook in Google Colab.
